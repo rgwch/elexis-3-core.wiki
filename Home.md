@@ -29,7 +29,7 @@ After that, Elexis is ready to launch: Go to the subdirectory `ch.elexis.core.p2
 
 ### Add plugins as needed
 
-You can either use Niklaus Giger's predefined update site at `http://download.elexis.info/elexis.3.base/snapshot`. Then you're done: This update site is already configured in the Elexis Menu (Help->Install new software)
+You can either use Niklaus Giger's predefined update site at [http://download.elexis.info/elexis.3.base/snapshot](http://download.elexis.info/elexis.3.base/snapshot). This update site is already predefined in the Elexis Menu (Help->Install new software)
 
 Or you can compile elexis-3-base quite the same way as shown above:
 
