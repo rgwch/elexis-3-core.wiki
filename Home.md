@@ -60,7 +60,7 @@ Create a new run configuration. (The predefined don't seem to work in my case). 
  * Chose "Run a product" and select "ch.elexis.core.application.product". 
  * Go to the tab "Plug-ins" and chose "Launch with" -> "Plugins selected below only". 
  * Click "deselect all".
- * Select only `ch.elexis.core.application" and click "Add Required plugins". _IMPORTANT_: Now DESELECT `ch.elexis.core.console.application`. 
+ * Select only `ch.elexis.core.application` and click "Add Required plugins". _IMPORTANT_: Now DESELECT `ch.elexis.core.console.application`. 
  * Hit "Apply" and then "Run". It will work.
 
 ### Add plugins as needed
