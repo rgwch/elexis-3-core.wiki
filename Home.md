@@ -6,7 +6,7 @@ But I'll try to simplify things here and help you to dive straight into your own
 
 ## Prerequisites
 
-You'll need a computer running Java 8 and Maven 3.0.x (That's right, not the later Versions of Maven, they won't work due to incompatibilities of some maven plugin used in the elexis repositories). And you'll need, of course, git.
+You'll need a computer running Java 8 and Maven __3.0.x__ (That's right, not the later Versions of Maven, they won't work due to incompatibilities of some maven plugin used in the elexis repositories). And you'll need, of course, git.
 
 ## Setup Maven build
 
