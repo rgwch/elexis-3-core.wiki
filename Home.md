@@ -41,7 +41,7 @@ In that case you must add the update site manually after compile. It is located 
 
 ## Setup Eclipse for development
 
-Theoretically, Install via oomph as pointed out [here](https://github.com/elexis/elexis-3-core/tree/master/ch.elexis.sdk) should be the easiest way. In practice, though, it fails every once in a while due to incompatibilities of new versions of the oomph installer with the lexis build script.
+Theoretically, Install via oomph as pointed out [here](https://github.com/elexis/elexis-3-core/tree/master/ch.elexis.sdk) should be the easiest way. In practice, though, it fails every once in a while due to incompatibilities of new versions of the oomph installer with the elexis build script.
  
 So, I'll recommend to make it the good ol' way:
 
