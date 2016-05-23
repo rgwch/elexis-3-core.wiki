@@ -1,0 +1,4 @@
+Compile elexis-3-base with the command: `mvn clean install -Dmaven.test.skip`:
+
+ * MacBook pro 15", 2.7 Ghz i7 4-Core, 16GB, SSD (MacOSX 10.10):    7' 15"
+ * AMD Phenom II, 3.4 Ghz 4-Core, 24GB, ElememtaryOS/ Ubuntu 14.4:  9' 34"
