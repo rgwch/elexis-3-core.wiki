@@ -37,7 +37,7 @@ Or you can compile elexis-3-base quite the same way as shown above:
     cd elexis-3-base
     mvn clean install -Dmaven.test.skip=true
 
-(Which will take quite a [[while|How long does it take?]]. In that case you must add the update site manually after compile. It is located at elexis-3-base/ch.elexis.base.p2site/target/
+(Which will take quite a [[while|How long does it take?]]). In that case you must add the update site manually after compile. It is located at elexis-3-base/ch.elexis.base.p2site/target/
 
 ## Setup Eclipse for development
 
