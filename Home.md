@@ -67,5 +67,17 @@ Create a new run configuration. (The predefined don't seem to work in my case). 
 
 Import elexis-3-base much the same way as shown above vor elexis-3-core. Don't forget to add them to a working set named "elexis base".  Extend your run configuration however you like. Don't forget to "add required plugins" and to "validate plugins" after you changed something.
 
+## Automated builds with Jenkins
+
+I bet you're already a docker user.  So, it's a breeze.
+
+ * create a directory for your build files, e.g. `/srv/jenkins`
+ * `docker run -p 8080:8080 -p 50000:50000 -v /srv/jenkins:/var/jenkins_home jenkins:alpine`
+ * Point your browser to localhost:8080 and go to 'jenkins configuration'
+ * In 'system configuration', install maven,version 3.0.5
+ * in 'plugins', install the git plugin
+ * restart jenkins
+ * create a new project named 'elexis-3-core', choose 'git' as source code management and enter the path of the repository, e.g. `https://github.com/rgwch/elexis-3-core`. In "goals and options", enter 'clean install -Dmaven.test.skip=true -Pall-archs'. Click "save".
+ * return to the jenkins overview and launch the build process for 'elexis-3-core'. Go and have a cup of coffee, it will take some time.
 
  
