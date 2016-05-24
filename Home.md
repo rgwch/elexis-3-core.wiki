@@ -77,7 +77,7 @@ I bet you're already a docker user.  So, it's a breeze.
  * In 'system configuration', install maven,version 3.0.5
  * in 'plugins', install the git plugin
  * restart jenkins
- * create a new project named 'elexis-3-core', choose 'git' as source code management and enter the path of the repository, e.g. `https://github.com/rgwch/elexis-3-core`. In "goals and options", enter 'clean install -Dmaven.test.skip=true -Pall-archs'. Click "save".
+ * create a new project of type "maven", named 'elexis-3-core', choose 'git' as source code management and enter the path of the repository, e.g. `https://github.com/rgwch/elexis-3-core`. In "goals and options", enter 'clean install -Dmaven.test.skip=true -Pall-archs'. Click "save".
  * return to the jenkins overview and launch the build process for 'elexis-3-core'. Go and have a cup of coffee, it will take some time.
 
  
